@@ -1,8 +1,19 @@
-# Khoumari Adam
+<a href="https://adam-os-two.vercel.app"><img src="header.svg" width="100%" alt="Khoumari Adam, embedded systems. A pixel spider soldering a circuit board."></a>
 
-Embedded systems master's student in Bouira, Algeria. I build ESP32 and robotics projects, and web apps with AI tools.
+<p align="center">
+<b><a href="https://adam-os-two.vercel.app">▶ Open my portfolio</a></b> · <a href="https://adam-os-two.vercel.app/resume">Résumé</a> · <a href="mailto:khoumariadam@gmail.com">khoumariadam@gmail.com</a>
+</p>
 
-**[Open my portfolio](https://adam-os-two.vercel.app)** · [Résumé](https://adam-os-two.vercel.app/resume) · [khoumariadam@gmail.com](mailto:khoumariadam@gmail.com)
+<table>
+<tr>
+<td width="50%"><a href="https://adam-os-two.vercel.app"><img src="https://raw.githubusercontent.com/khoumariadam-maker/adam-os/main/docs/screenshots/desktop.png" alt="Adam OS, a Windows 98-style portfolio"></a></td>
+<td width="50%"><a href="https://adam-os-two.vercel.app/?open=breadboard"><img src="https://raw.githubusercontent.com/khoumariadam-maker/adam-os/main/docs/screenshots/breadboard-esp32-desktop.webp" alt="3D breadboard simulator running an ESP32"></a></td>
+</tr>
+<tr>
+<td align="center"><b>Adam OS</b>: my portfolio as a desktop</td>
+<td align="center"><b>Try it</b>: blink an LED on a simulated ESP32</td>
+</tr>
+</table>
 
 ## Working on
 
