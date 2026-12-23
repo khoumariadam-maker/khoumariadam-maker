@@ -1,16 +1,20 @@
-## Hi there 👋
+# Khoumari Adam
 
-<!--
-**khoumariadam-maker/khoumariadam-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems master's student in Bouira, Algeria. I build ESP32 and robotics projects, and web apps with AI tools.
 
-Here are some ideas to get you started:
+**[Open my portfolio](https://adam-os-two.vercel.app)** · [Résumé](https://adam-os-two.vercel.app/resume) · [khoumariadam@gmail.com](mailto:khoumariadam@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Working on
+
+An in-car driver assistant for my final-year project: an ESP32-S3 that reads the car over OBD-II, with GPS, motion sensing, a screen and voice.
+
+## Projects
+
+- **[Adam OS](https://github.com/khoumariadam-maker/adam-os)**: my portfolio as a Windows 98-style desktop, with a working circuit simulator, a PID line-follower game and a simulated car dashboard.
+- **[Junction Temperature Estimator](https://github.com/khoumariadam-maker/ese-junction-temperature)**: a team university project that predicts chip temperature from voltage and CPU load with linear regression.
+
+## Also
+
+President of the Afaq Scientific Club at Bouira University. I designed and ran a 4-day ESP32 robot car workshop for 30+ participants, and taught Arduino and robotics to kids aged 10 to 16.
+
+**Tools:** Embedded C, Arduino, ESP32, Raspberry Pi, Python, TypeScript, React, Next.js, Docker
