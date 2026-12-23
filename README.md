@@ -1,31 +1,32 @@
-<a href="https://adam-os-two.vercel.app"><img src="header.svg" width="100%" alt="Khoumari Adam, embedded systems. A pixel spider soldering a circuit board."></a>
+<a href="https://adam-os-two.vercel.app"><img src="assets/header.svg" width="100%" alt="Khoumari Adam, embedded systems engineering. A pixel spider solders a circuit board above a night city."></a>
 
 <p align="center">
-<b><a href="https://adam-os-two.vercel.app">▶ Open my portfolio</a></b> · <a href="https://adam-os-two.vercel.app/resume">Résumé</a> · <a href="mailto:khoumariadam@gmail.com">khoumariadam@gmail.com</a>
+<a href="https://adam-os-two.vercel.app"><img src="assets/btn-portfolio.svg" width="32%" alt="portfolio"></a>
+<a href="https://adam-os-two.vercel.app/resume"><img src="assets/btn-resume.svg" width="32%" alt="resume"></a>
+<a href="mailto:khoumariadam@gmail.com"><img src="assets/btn-email.svg" width="32%" alt="email me"></a>
 </p>
 
-<table>
-<tr>
-<td width="50%"><a href="https://adam-os-two.vercel.app"><img src="https://raw.githubusercontent.com/khoumariadam-maker/adam-os/main/docs/screenshots/desktop.png" alt="Adam OS, a Windows 98-style portfolio"></a></td>
-<td width="50%"><a href="https://adam-os-two.vercel.app/?open=breadboard"><img src="https://raw.githubusercontent.com/khoumariadam-maker/adam-os/main/docs/screenshots/breadboard-esp32-desktop.webp" alt="3D breadboard simulator running an ESP32"></a></td>
-</tr>
-<tr>
-<td align="center"><b>Adam OS</b>: my portfolio as a desktop</td>
-<td align="center"><b>Try it</b>: blink an LED on a simulated ESP32</td>
-</tr>
-</table>
+<a href="https://adam-os-two.vercel.app/?open=car"><img src="assets/now-building.svg" width="100%" alt="In-car driver assistant, my final-year project, in progress. The car sends data through an ELM327 OBD-II adapter over Bluetooth Low Energy to an ESP32-S3, with GPS, an IMU, a screen and voice."></a>
 
-## Working on
+<a href="https://github.com/khoumariadam-maker/adam-os"><img src="assets/adam-os.svg" width="100%" alt="Adam OS, my portfolio as a Windows 98-style desktop: a circuit simulator, a PID line follower and a circuit routing puzzle."></a>
 
-An in-car driver assistant for my final-year project: an ESP32-S3 that reads the car over OBD-II, with GPS, motion sensing, a screen and voice.
+<a href="https://github.com/khoumariadam-maker/ese-junction-temperature"><img src="assets/junction-temp.svg" width="100%" alt="Junction Temperature Estimator, a team project: linear regression that predicts chip temperature from voltage and CPU load, trained on 500 simulated readings."></a>
 
-## Projects
+<a href="https://adam-os-two.vercel.app/?open=projects&amp;item=race-challenge"><img src="assets/club.svg" width="100%" alt="Race Challenge: a 4-day workshop I designed and ran as president of the Afaq Scientific Club, where 30+ beginners built an ESP32 robot car. I also taught Arduino and robotics to kids aged 10 to 16."></a>
 
-- **[Adam OS](https://github.com/khoumariadam-maker/adam-os)**: my portfolio as a Windows 98-style desktop, with a working circuit simulator, a PID line-follower game and a simulated car dashboard.
-- **[Junction Temperature Estimator](https://github.com/khoumariadam-maker/ese-junction-temperature)**: a team university project that predicts chip temperature from voltage and CPU load with linear regression.
+<a href="https://adam-os-two.vercel.app/?open=skills"><img src="assets/skills.svg" width="100%" alt="Tools: Embedded C, Arduino, ESP32, Raspberry Pi, Python, TypeScript, React, Next.js, Docker."></a>
 
-## Also
+<a href="https://adam-os-two.vercel.app"><img src="assets/footer.svg" width="100%" alt="Thanks for stopping by."></a>
 
-President of the Afaq Scientific Club at Bouira University. I designed and ran a 4-day ESP32 robot car workshop for 30+ participants, and taught Arduino and robotics to kids aged 10 to 16.
+<details>
+<summary>Text version</summary>
 
-**Tools:** Embedded C, Arduino, ESP32, Raspberry Pi, Python, TypeScript, React, Next.js, Docker
+**Khoumari Adam**, embedded systems master's student in Bouira, Algeria. [Portfolio](https://adam-os-two.vercel.app) · [Résumé](https://adam-os-two.vercel.app/resume) · [khoumariadam@gmail.com](mailto:khoumariadam@gmail.com)
+
+- **Now building:** an in-car driver assistant for my final-year project. An ESP32-S3 reads the car over OBD-II, with GPS, motion sensing, a screen and voice.
+- **[Adam OS](https://github.com/khoumariadam-maker/adam-os):** my portfolio as a Windows 98-style desktop, with a working circuit simulator, a PID line-follower game and a simulated car dashboard.
+- **[Junction Temperature Estimator](https://github.com/khoumariadam-maker/ese-junction-temperature):** a team university project that predicts chip temperature from voltage and CPU load with linear regression.
+- **Afaq Scientific Club, Bouira University:** president. I designed and ran a 4-day ESP32 robot car workshop for 30+ participants, and taught Arduino and robotics to kids aged 10 to 16.
+- **Tools:** Embedded C, Arduino, ESP32, Raspberry Pi, Python, TypeScript, React, Next.js, Docker
+
+</details>
