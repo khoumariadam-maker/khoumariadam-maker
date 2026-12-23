@@ -1,22 +1,22 @@
-<a href="https://adam-os-two.vercel.app"><img src="assets/classic/header.svg" width="100%" alt="Khoumari Adam, embedded systems, Bouira, Algeria. A pixel spider in a cream jacket types on a laptop under a blue sky."></a>
+<a href="https://adam-os-two.vercel.app"><img src="assets/win98/header.svg" width="100%" alt="Khoumari Adam, embedded systems, Bouira, Algeria. A masked pixel spider kid with messy brown hair and a cream jacket types on a laptop under a blue sky."></a>
 
 <p align="center">
-<a href="https://adam-os-two.vercel.app"><img src="assets/classic/btn-portfolio.svg" width="32%" alt="portfolio"></a>
-<a href="https://adam-os-two.vercel.app/resume"><img src="assets/classic/btn-resume.svg" width="32%" alt="resume"></a>
-<a href="mailto:khoumariadam@gmail.com"><img src="assets/classic/btn-email.svg" width="32%" alt="email me"></a>
+<a href="https://adam-os-two.vercel.app"><img src="assets/win98/btn-portfolio.svg" width="32%" alt="portfolio"></a>
+<a href="https://adam-os-two.vercel.app/resume"><img src="assets/win98/btn-resume.svg" width="32%" alt="resume"></a>
+<a href="mailto:khoumariadam@gmail.com"><img src="assets/win98/btn-email.svg" width="32%" alt="email me"></a>
 </p>
 
-<a href="https://adam-os-two.vercel.app/?open=car"><img src="assets/classic/now-building.svg" width="100%" alt="In-car driver assistant, my final-year project, in progress. The car sends data through an ELM327 OBD-II adapter over Bluetooth Low Energy to an ESP32-S3, with GPS, an IMU, a screen and voice."></a>
+<a href="https://adam-os-two.vercel.app/?open=car"><img src="assets/win98/now-building.svg" width="100%" alt="In-car driver assistant, my final-year project, in progress. The car sends data through an ELM327 OBD-II adapter over Bluetooth Low Energy to an ESP32-S3, with GPS, an IMU, a screen and voice."></a>
 
-<a href="https://github.com/khoumariadam-maker/adam-os"><img src="assets/classic/adam-os.svg" width="100%" alt="Adam OS, my portfolio as a Windows 98-style desktop: a circuit simulator, a PID line follower, a car dashboard and a circuit routing puzzle."></a>
+<a href="https://github.com/khoumariadam-maker/adam-os"><img src="assets/win98/adam-os.svg" width="100%" alt="Adam OS, my portfolio as a Windows 98-style desktop: a circuit simulator, a PID line follower, a car dashboard and a circuit routing puzzle."></a>
 
-<a href="https://github.com/khoumariadam-maker/ese-junction-temperature"><img src="assets/classic/junction-temp.svg" width="100%" alt="Junction Temperature Estimator, a team project: linear regression that predicts chip temperature from voltage and CPU load, trained on 500 simulated readings."></a>
+<a href="https://github.com/khoumariadam-maker/ese-junction-temperature"><img src="assets/win98/junction-temp.svg" width="100%" alt="Junction Temperature Estimator, a team project: linear regression that predicts chip temperature from voltage and CPU load, trained on 500 simulated readings."></a>
 
-<a href="https://adam-os-two.vercel.app/?open=projects&amp;item=race-challenge"><img src="assets/classic/club.svg" width="100%" alt="Race Challenge: a 4-day workshop I designed and ran as president of the Afaq Scientific Club, where 30+ beginners built an ESP32 robot car. I also taught Arduino and robotics to kids aged 10 to 16."></a>
+<a href="https://adam-os-two.vercel.app/?open=projects&amp;item=race-challenge"><img src="assets/win98/club.svg" width="100%" alt="Race Challenge: a 4-day workshop I designed and ran as president of the Afaq Scientific Club, where 30+ beginners built an ESP32 robot car. I also taught Arduino and robotics to kids aged 10 to 16."></a>
 
-<a href="https://adam-os-two.vercel.app/?open=skills"><img src="assets/classic/skills.svg" width="100%" alt="Tools: Embedded C, Arduino, ESP32, Raspberry Pi, Python, TypeScript, React, Next.js, Docker."></a>
+<a href="https://adam-os-two.vercel.app/?open=skills"><img src="assets/win98/skills.svg" width="100%" alt="Tools: Embedded C, Arduino, ESP32, Raspberry Pi, Python, TypeScript, React, Next.js, Docker."></a>
 
-<a href="https://adam-os-two.vercel.app"><img src="assets/classic/footer.svg" width="100%" alt="Thanks for stopping by."></a>
+<a href="https://adam-os-two.vercel.app"><img src="assets/win98/footer.svg" width="100%" alt="Thanks for stopping by."></a>
 
 <details>
 <summary>Text version</summary>
