@@ -10,6 +10,10 @@
 
 <a href="https://github.com/khoumariadam-maker/adam-os"><img src="assets/win98/adam-os.svg" width="100%" alt="Adam OS, my portfolio as a Windows 98-style desktop: a circuit simulator, a PID line follower, a car dashboard and a circuit routing puzzle."></a>
 
+<a href="https://github.com/khoumariadam-maker/nova-desk-companion"><img src="assets/win98/nova.svg" width="100%" alt="NOVA, an ESP32-S3 desktop companion with an OLED face and ten moods. A vibe-coded hardware design and simulation made with AI coding agents; no physical board has been built."></a>
+
+<a href="https://github.com/khoumariadam-maker/assaultcube-reverse-engineering"><img src="assets/win98/assaultcube.svg" width="100%" alt="AssaultCube reverse engineering, a Master 2 team project: static analysis with Ghidra and an AI assistant, with our own tools that write replay and map files the game accepts."></a>
+
 <a href="https://github.com/khoumariadam-maker/ese-junction-temperature"><img src="assets/win98/junction-temp.svg" width="100%" alt="Junction Temperature Estimator, a team project: linear regression that predicts chip temperature from voltage and CPU load, trained on 500 simulated readings."></a>
 
 <a href="https://adam-os-two.vercel.app/?open=projects&amp;item=race-challenge"><img src="assets/win98/club.svg" width="100%" alt="Race Challenge: a 4-day workshop I designed and ran as president of the Afaq Scientific Club, where 30+ beginners built an ESP32 robot car. I also taught Arduino and robotics to kids aged 10 to 16."></a>
@@ -25,6 +29,8 @@
 
 - **Now building:** an in-car driver assistant for my final-year project. An ESP32-S3 reads the car over OBD-II, with GPS, motion sensing, a screen and voice.
 - **[Adam OS](https://github.com/khoumariadam-maker/adam-os):** my portfolio as a Windows 98-style desktop, with a working circuit simulator, a PID line-follower game and a simulated car dashboard.
+- **[NOVA](https://github.com/khoumariadam-maker/nova-desk-companion):** a vibe-coded ESP32-S3 desk companion, made with AI coding agents. Design and simulation only; no board has been built.
+- **[AssaultCube reverse engineering](https://github.com/khoumariadam-maker/assaultcube-reverse-engineering):** a Master 2 team project using Ghidra and an AI assistant, with static analysis only.
 - **[Junction Temperature Estimator](https://github.com/khoumariadam-maker/ese-junction-temperature):** a team university project that predicts chip temperature from voltage and CPU load with linear regression.
 - **Afaq Scientific Club, Bouira University:** president. I designed and ran a 4-day ESP32 robot car workshop for 30+ participants, and taught Arduino and robotics to kids aged 10 to 16.
 - **Tools:** Embedded C, Arduino, ESP32, Raspberry Pi, Python, TypeScript, React, Next.js, Docker
